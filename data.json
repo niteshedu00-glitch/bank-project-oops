@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Nitesh verma",
+        "age": 18,
+        "email": "nitesh.edu00@gmail.com",
+        "pin": 1234,
+        "accountNo.": 123456,
+        "Balance": 0
+    },
+    {
+        "name": "sameer khan",
+        "age": 25,
+        "email": "smeer@gmail.com",
+        "pin": 1234,
+        "accountNo.": "0l#d1W3",
+        "Balance": 10000
+    }
+]
